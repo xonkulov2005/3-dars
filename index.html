@@ -12,7 +12,7 @@
         <span class="text"
           ><img
             class="logo"
-            src="./images/a5622dd9e18c77f5f43425558c937914bb8e515e.png"
+            src="./images/logo.png"
             alt=""
             width="24"
             height="24"
@@ -26,10 +26,15 @@
             <li><a class="nav-link" href="#">New</a></li>
           </ul>
           <button class="toggle-btn">
-            <img class="moon" src="./images/bx-moon.png" alt="" />
+            <img class="moon" src="./images/moon.png" alt="" />
           </button>
-          <button class="menu-btn">
-            <img src="./images/bx-grid-alt.svg.svg" alt="" />
+          <button
+            class="menu-btn"
+            type="button"
+            aria-label="Menyuni ochish"
+            aria-expanded="false"
+          >
+            <img src="./images/bx-x.svg.svg" alt="" />
           </button>
         </nav>
       </div>
@@ -49,21 +54,9 @@
       <section class="second-section">
         <h2 class="sub-title">Start Giving This Christmas</h2>
         <div class="box-container">
-          <div class="box">
-            <img class="box-img" src="./images/prize.png" alt="" />
-            <h3 class="box-title">Surprise gifts</h3>
-            <p class="inner-text">They are the best gifts there is.</p>
-          </div>
-          <div class="box">
-            <img class="box-img" src="./images/ring.png" alt="" />
-            <h3 class="box-title">Ornaments</h3>
-            <p class="inner-text">Give a moment to decorate</p>
-          </div>
-          <div class="box">
-            <img class="box-img" src="./images/perchatka.png" alt="" />
-            <h3 class="box-title">Lots of love</h3>
-            <p class="inner-text">Give away feelings that last forever</p>
-          </div>
+          <div class="box"></div>
+          <div class="box"></div>
+          <div class="box"></div>
         </div>
       </section>
       <section class="third-section">
@@ -78,8 +71,30 @@
         </div>
         <img class="pechka" src="./images/pechka.png" alt="" />
       </section>
+      <section class="gifts-container">
+        <h2 class="gifts-title">Share A Gift</h2>
+        <div class="gifts">
+          <div class="gift-box"></div>
+          <div class="gift-box"></div>
+          <div class="gift-box"></div>
+          <div class="gift-box"></div>
+          <div class="gift-box"></div>
+        </div>
+      </section>
+      <section class="new-gift-section">
+        <h2 class="gifts-title">New Gifts</h2>
+        <div class="gift-wrapper">
+          <div class="new-gift-box"></div>
+          <div class="new-gift-box"></div>
+          <div class="new-gift-box"></div>
+        </div>
+        <div class="circles">
+          <span class="first-circle"></span><span class="second-circle"></span
+          ><span class="third-circle"></span>
+        </div>
+      </section>
     </main>
     <footer></footer>
-    <script src="./app.js"></script>
+    <script type="module" src="./app.js"></script>
   </body>
 </html>
